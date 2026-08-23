@@ -1,0 +1,14 @@
+[2026-08-23 18:47:19] INFO     [TumorAI]: Incoming prediction request: test_mri.png
+[2026-08-23 18:47:19] INFO     [TumorAI]: Loading ML model from HuggingFace Hub...
+[2026-08-23 18:47:32] INFO     [TumorAI]: Model loaded successfully.
+[2026-08-23 18:47:33] INFO     [TumorAI]: Prediction: Malignant (79.15%)
+[2026-08-23 18:47:46] INFO     [TumorAI]: Incoming GradCAM request: test_mri.png
+[2026-08-23 18:47:46] INFO     [TumorAI]: Prediction: Malignant (79.15%)
+[2026-08-23 18:47:46] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'
+[2026-08-23 19:20:06] INFO     [TumorAI]: Incoming prediction request: test_mri.png
+[2026-08-23 19:20:06] INFO     [TumorAI]: Loading ML model from HuggingFace Hub...
+[2026-08-23 19:20:08] INFO     [TumorAI]: Model loaded successfully.
+[2026-08-23 19:20:08] INFO     [TumorAI]: Prediction: No Tumor (76.96%)
+[2026-08-23 19:20:08] INFO     [TumorAI]: Incoming GradCAM request: test_mri.png
+[2026-08-23 19:20:08] INFO     [TumorAI]: Prediction: No Tumor (76.96%)
+[2026-08-23 19:20:08] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'

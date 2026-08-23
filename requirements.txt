@@ -1,0 +1,13 @@
+numpy
+pandas 
+matplotlib
+seaborn
+tensorflow>=2.16.1
+opencv-python-headless
+pillow
+huggingface_hub
+fastapi
+uvicorn
+python-multipart
+httpx
+setuptools
