@@ -12,3 +12,18 @@
 [2026-08-23 19:20:08] INFO     [TumorAI]: Incoming GradCAM request: test_mri.png
 [2026-08-23 19:20:08] INFO     [TumorAI]: Prediction: No Tumor (76.96%)
 [2026-08-23 19:20:08] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'
+[2026-08-23 19:26:46] INFO     [TumorAI]: Incoming GradCAM request: 41598_2023_41576_Fig1_HTML.jpg
+[2026-08-23 19:26:46] INFO     [TumorAI]: Prediction: Benign (99.97%)
+[2026-08-23 19:26:46] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'
+[2026-08-23 19:26:46] INFO     [TumorAI]: Incoming prediction request: 41598_2023_41576_Fig1_HTML.jpg
+[2026-08-23 19:26:46] INFO     [TumorAI]: Prediction: Benign (99.97%)
+[2026-08-23 19:30:38] INFO     [TumorAI]: Incoming GradCAM request: 41598_2023_41576_Fig1_HTML.jpg
+[2026-08-23 19:30:38] INFO     [TumorAI]: Prediction: Benign (99.97%)
+[2026-08-23 19:30:38] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'
+[2026-08-23 19:30:38] INFO     [TumorAI]: Incoming prediction request: 41598_2023_41576_Fig1_HTML.jpg
+[2026-08-23 19:30:39] INFO     [TumorAI]: Prediction: Benign (99.97%)
+[2026-08-23 19:30:44] INFO     [TumorAI]: Incoming GradCAM request: 239054524b9f531d355ca7bcbfb892_big_gallery.webp
+[2026-08-23 19:30:44] INFO     [TumorAI]: Prediction: Benign (97.77%)
+[2026-08-23 19:30:44] INFO     [TumorAI]: GradCAM target layer resolved: 'conv2d_3'
+[2026-08-23 19:30:44] INFO     [TumorAI]: Incoming prediction request: 239054524b9f531d355ca7bcbfb892_big_gallery.webp
+[2026-08-23 19:30:44] INFO     [TumorAI]: Prediction: Benign (97.77%)
